@@ -4,17 +4,17 @@ Alright here's something I can see us doing. We can use a sunrise alarm clock (h
 
 Inputs/sensors
 
-*     Wireless connectivity – possibly use for timekeeping, though it could be optional since the RPi operating system has a clock that can be manually set
-*     Wireless connectivity for weather – requires user to input an API key somehow, maybe bluetooth? Would use the Adafruit app to pass in one
-*     Light sensor if we want to detect ambient light
-*     Buttons
+* Wireless connectivity – possibly use for timekeeping, though it could be optional since the RPi operating system has a clock that can be manually set
+* Wireless connectivity for weather – requires user to input an API key somehow, maybe bluetooth? Would use the Adafruit app to pass in one
+* Light sensor if we want to detect ambient light
+* Buttons
 
 
 Outputs
 
-*     Sunrise light – would need to purchase
-*     LED indicators for weather
-*     7-segment display for time or a backlit e-ink display is also quite nice. An additional feature can be detecting ambient light and adjusting backlight as needed.
+* Sunrise light – would need to purchase
+* LED indicators for weather
+* 7-segment display for time or a backlit e-ink display is also quite nice. An additional feature can be detecting ambient light and adjusting backlight as needed.
 
 
 ---
@@ -23,13 +23,13 @@ If we want to move away from an alarm clock and more into a status display, ther
 
 Input/sensors
 
-*     Wireless connectivity (internet and/or bluetooth)
-*     Probably both: wireless for API calls and bluetooth for phone communications
+* Wireless connectivity (internet and/or bluetooth)
+* Probably both: wireless for API calls and bluetooth for phone communications
 
 
 Outputs 
 
-*     Draw onto screen. That's about it
+* Draw onto screen. That's about it
 
 
 
@@ -39,13 +39,13 @@ Another existing product we can give a more open source spin on is a productivit
 
 Inputs/sensors
 
-*     Wireless, bluetooth + internet
-*     Time keeping, could use RPi for ease but can be implemented at a lower level
-*     Buttons, dials
+* Wireless, bluetooth + internet
+* Time keeping, could use RPi for ease but can be implemented at a lower level
+* Buttons, dials
 
 
 Outputs
 
-*     Screen
-*     Indicator light + servo for the pop-up when a timer's done
-*     Tbh I need to look at it again to see what it does
+* Screen
+* Indicator light + servo for the pop-up when a timer's done
+* Tbh I need to look at it again to see what it does

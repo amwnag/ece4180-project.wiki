@@ -49,3 +49,9 @@ Outputs
 * Screen
 * Indicator light + servo for the pop-up when a timer's done
 * Tbh I need to look at it again to see what it does
+
+
+
+***
+
+iDog :pleading_face: 

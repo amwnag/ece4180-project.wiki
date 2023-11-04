@@ -56,3 +56,5 @@ Outputs
 ***
 
 ## iDog :pleading_face: 
+
+* Tamagotchi-like pal: https://www.reddit.com/r/raspberry_pi/comments/10ce6lo/tiro_the_fun_little_desk_bot/

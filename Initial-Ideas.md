@@ -18,23 +18,6 @@ Outputs
 
 ---
 
-## Status Display
-If we want to move away from an alarm clock and more into a status display, there's a product that we can build except make it open source (https://www.kickstarter.com/projects/tidbyt/gen2). We could use the project previously linked (https://www.reddit.com/r/raspberry_pi/comments/13jy8mi/i_built_an_eink_dashboard_for_displaying_the_map/) as a template or starting point. 
-
-Input/sensors
-
-* Wireless connectivity (internet and/or bluetooth)
-* Probably both: wireless for API calls and bluetooth for phone communications
-
-
-Outputs 
-
-* Draw onto screen. That's about it
-
-
-
----
-
 ## Productivity Timer
 Another existing product we can give a more open source spin on is a productivity timer (https://www.kickstarter.com/projects/focush/stay-productive-with-focush).
 

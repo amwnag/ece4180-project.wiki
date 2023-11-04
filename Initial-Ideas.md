@@ -52,9 +52,10 @@ Outputs
 * Tbh I need to look at it again to see what it does
 
 
-
-***
+---
 
 ## iDog :pleading_face: 
 
 * Tamagotchi-like pal: https://www.reddit.com/r/raspberry_pi/comments/10ce6lo/tiro_the_fun_little_desk_bot/
+* Device that tracks status of gardening plant -- plant needs water? In a way it's connected
+    * https://store.ncd.io/product/wireless-soil-moisture-sensor-greenhouse-iot/

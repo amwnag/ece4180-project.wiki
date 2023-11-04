@@ -20,15 +20,24 @@ Outputs
 ## Plant-connected Desk Buddy 
 
 * iDog :pleading_face:
+    * Option of making it in the direction of music
 * Tamagotchi-like pal: https://www.reddit.com/r/raspberry_pi/comments/10ce6lo/tiro_the_fun_little_desk_bot/
     * https://tigertribe.com.au/products/roly-poly-koala
 * Device that tracks status of gardening plant -- plant needs water? In a way it's connected
     * https://store.ncd.io/product/wireless-soil-moisture-sensor-greenhouse-iot/
+    * https://learn.sparkfun.com/tutorials/blynk-board-project-guide/project-12-botanitweeting
+
+Inputs
+* (Fill me out!)
+
+
+Outputs
+* (Fill me out!)
 
 ---
 
 ## Alarm Clock
-Alright here's something I can see us doing. We can use a sunrise alarm clock (https://github.com/aaronscode/SolarClock) as a base. Alongside the clock, there could be a separate screen or section of the screen that shows weather at a glance (https://www.instructables.com/Simple-Raspberry-Pi-Weather-Station/) or a slightly more complicated view for weather beyond LEDs (https://www.reddit.com/r/raspberry_pi/comments/13jy8mi/i_built_an_eink_dashboard_for_displaying_the_map/). 
+We can use a sunrise alarm clock (https://github.com/aaronscode/SolarClock) as a base. Alongside the clock, there could be a separate screen or section of the screen that shows weather at a glance (https://www.instructables.com/Simple-Raspberry-Pi-Weather-Station/) or a slightly more complicated view for weather beyond LEDs (https://www.reddit.com/r/raspberry_pi/comments/13jy8mi/i_built_an_eink_dashboard_for_displaying_the_map/). 
 
 Inputs/sensors
 

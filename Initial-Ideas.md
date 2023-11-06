@@ -1,5 +1,5 @@
 ## Project Proposal Questions
-Brief Description of Design Project:
+Brief Description of Design Project
 
 List any closely related projects (URLs) and describe how your project will be different or improved.
 
@@ -13,34 +13,44 @@ Inputs/sensors
 
 * Wireless, bluetooth + internet
 * Time keeping, could use RPi for ease but can be implemented at a lower level
-* Buttons, dials
-
+* Buttons, dials, toggles
 
 Outputs
 
-* Screen
+* Screen (large, possibly e-ink)
 * Indicator light + servo for the pop-up when a timer's done
-* Tbh I need to look at it again to see what it does
 
+Components
+* Software GUI to manage tasks and backend code
+* Internal power supply, rechargeable?
 
 ---
 
 ## Plant-connected Desk Buddy 
 
-* iDog :pleading_face:
-    * Option of making it in the direction of music
-* Tamagotchi-like pal: https://www.reddit.com/r/raspberry_pi/comments/10ce6lo/tiro_the_fun_little_desk_bot/
-    * https://tigertribe.com.au/products/roly-poly-koala
-* Device that tracks status of gardening plant -- plant needs water? In a way it's connected
+* iDog :pleading_face: (https://en.wikipedia.org/wiki/IDog)
+    * We can extend our focus into music playback and visualization (rest of proposal will be written without it)
+* Use the base of a Tamagotchi-like pal (https://www.reddit.com/r/raspberry_pi/comments/10ce6lo/tiro_the_fun_little_desk_bot/) and potentially can be bottom-weighted if we want fun factor (fun is unfortunately low priority) (https://tigertribe.com.au/products/roly-poly-koala)
+* Device that tracks status of gardening plant
+* If the plant needs water, the screen will reflect that (sad face)
+* Humidity sensor setups
     * https://store.ncd.io/product/wireless-soil-moisture-sensor-greenhouse-iot/
     * https://learn.sparkfun.com/tutorials/blynk-board-project-guide/project-12-botanitweeting
 
-Inputs
-* (Fill me out!)
-
+Inputs/sensors
+* Humidity/moisture sensor (on hand, https://www.sparkfun.com/products/13637) 
+* Buttons input
+* Motion sensor? Desk friend can respond to being picked up
+* Wireless capability to link the two parts of the system (sensor and tamagotchi)
 
 Outputs
-* (Fill me out!)
+* Display, could use uLCD
+* Possibly speakers
+
+More components
+* Internal power supply, batteries or rechargeable?
+* USB port for microcontroller connection
+* Design chasis (CAD design required)
 
 ---
 

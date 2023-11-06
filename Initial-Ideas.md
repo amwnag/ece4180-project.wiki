@@ -57,7 +57,7 @@ More components
 ---
 
 ## Alarm Clock
-We can use a sunrise alarm clock (https://github.com/aaronscode/SolarClock) as a base. Alongside the clock, there could be a separate screen or section of the screen that shows weather at a glance (https://www.instructables.com/Simple-Raspberry-Pi-Weather-Station/) or a slightly more complicated view for weather beyond LEDs (https://www.reddit.com/r/raspberry_pi/comments/13jy8mi/i_built_an_eink_dashboard_for_displaying_the_map/). 
+We can use a sunrise alarm clock (https://github.com/aaronscode/SolarClock) as a base. Alongside the clock, there could be a separate screen or section of the screen that shows weather at a glance (https://www.instructables.com/Simple-Raspberry-Pi-Weather-Station/) or a slightly more complicated view for weather beyond LEDs (https://github.com/chrisjtwomey/inkplate10-weather-cal). 
 
 Inputs/sensors
 

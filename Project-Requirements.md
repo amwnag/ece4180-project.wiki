@@ -1,9 +1,9 @@
 ECE 4180 Team Design Project
 
 Work in Teams of 2 to 4, 3 seems to work best (I expect more work from more people)
-Duration: From now until end of semester
-Expected time spent on project: average of around 10 hours a week after Test II
-Other team members will be asked to evaluate your effort at the end.
+* Duration: From now until end of semester
+* Expected time spent on project: average of around 10 hours a week after Test II
+* Other team members will be asked to evaluate your effort at the end.
 
 Idea: Build and interesting embedded device or embedded software driver or tool. The majority of the software effort should be in the C family of languages and it should be based on the equipment and software we have used and have available already in the lab. A project proposal and final exam period oral presentations are required along with a pre-final demo and complete web page documentation, See ECE 4180 Design Project examples at http://users.ece.gatech.edu/~hamblen/489X/projects/ and http://developer.mbed.org/cookbook/Student-Projects for older mbed projects
 
@@ -34,7 +34,7 @@ Design and Build a new breakout board and develop an mbed/Pi driver for a new de
 -	Don’t have an easy way to solder large surface mount ICs, but smaller ones are possible.
 -	Only those with some prior PCB experience should probably try this option.
 
-It would be safer this term to only use parts that are currently available
+**It would be safer this term to only use parts that are currently available**
 Note: If you need to buy hardware, you have very little time. Only DigiKey, Adafruit. or Sparkfun tends to ship parts quickly if they cannot be found in town, a typical electronics distributor can take months – also Micro Center in town might be an option but they only have a few things! Typically, a limited amount of funds are available for small parts purchase for a project. GT must order them over a website (no reimbursement for purchases you make!). If GT purchases parts for a project, they must be returned at the end of the project. No GT purchases can be made until a project is approved and keep in mind that any GT purchase and shipping will likely take 1-2 weeks!
 
 ## Some other ideas based on new hardware

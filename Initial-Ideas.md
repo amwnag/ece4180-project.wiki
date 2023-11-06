@@ -11,9 +11,10 @@ Another existing product we can give a more open source spin on is a productivit
 
 Inputs/sensors
 
-* Wireless, bluetooth + internet
+* Wireless, bluetooth + internet, phone connection to input tasks
 * Time keeping, could use RPi for ease but can be implemented at a lower level
 * Buttons, dials, toggles
+* Touch screen
 
 Outputs
 
@@ -21,7 +22,8 @@ Outputs
 * Indicator light + servo for the pop-up when a timer's done
 
 Components
-* Software GUI to manage tasks and backend code
+* GUI to manage tasks
+* Most software intensive
 * Internal power supply, rechargeable?
 
 ---

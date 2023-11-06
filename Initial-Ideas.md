@@ -1,9 +1,9 @@
 ## Project Proposal Questions
-Brief Description of Design Project
+1. Brief Description of Design Project
 
-List any closely related projects (URLs) and describe how your project will be different or improved.
+2. List any closely related projects (URLs) and describe how your project will be different or improved.
 
-If you need any parts or software not available in the lab or in your parts kit, what is your plan to obtain the parts quickly (within 10 days)? – With the current virus issues, I would recommend using only what is already available in the lab this term, since ordering and shipping may be disrupted.
+3. If you need any parts or software not available in the lab or in your parts kit, what is your plan to obtain the parts quickly (within 10 days)? – With the current virus issues, I would recommend using only what is already available in the lab this term, since ordering and shipping may be disrupted.
 
 
 ## Productivity Timer

@@ -31,9 +31,8 @@ Components
 ## Plant-connected Desk Buddy 
 
 
-* Use the base of a Tamagotchi-like pal (https://www.reddit.com/r/raspberry_pi/comments/10ce6lo/tiro_the_fun_little_desk_bot/) and potentially can be bottom-weighted if we want fun factor (fun is unfortunately low priority) (https://tigertribe.com.au/products/roly-poly-koala)
-* Device that tracks status of gardening plant
-* If the plant needs water, the screen will reflect that (sad face)
+Device that tracks status of gardening plant. Can start off with the base of this Tamagotchi-like desk toy (https://www.reddit.com/r/raspberry_pi/comments/10ce6lo/tiro_the_fun_little_desk_bot/) and potentially can be bottom-weighted if we want fun factor (fun is unfortunately low priority) (https://tigertribe.com.au/products/roly-poly-koala)
+* If the plant needs water, the screen will reflect that (display sad face) and make a quick notification sound
 * Humidity sensor setups
     * https://store.ncd.io/product/wireless-soil-moisture-sensor-greenhouse-iot/
     * https://learn.sparkfun.com/tutorials/blynk-board-project-guide/project-12-botanitweeting
@@ -46,7 +45,7 @@ Inputs/sensors
 
 Outputs
 * Display, could use uLCD
-* Possibly speakers
+* Possibly speakers or a beeper
 
 More components
 * Internal power supply, batteries or rechargeable?

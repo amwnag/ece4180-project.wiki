@@ -30,8 +30,7 @@ Components
 
 ## Plant-connected Desk Buddy 
 
-* iDog :pleading_face: (https://en.wikipedia.org/wiki/IDog)
-    * We can extend our focus into music playback and visualization (rest of proposal will be written without it)
+
 * Use the base of a Tamagotchi-like pal (https://www.reddit.com/r/raspberry_pi/comments/10ce6lo/tiro_the_fun_little_desk_bot/) and potentially can be bottom-weighted if we want fun factor (fun is unfortunately low priority) (https://tigertribe.com.au/products/roly-poly-koala)
 * Device that tracks status of gardening plant
 * If the plant needs water, the screen will reflect that (sad face)
@@ -72,3 +71,21 @@ Outputs
 * Sunrise light – would need to purchase
 * LED indicators for weather
 * 7-segment display for time or a backlit e-ink display is also quite nice. An additional feature can be detecting ambient light and adjusting backlight as needed.
+
+
+---
+
+## iDog
+* iDog :pleading_face: (https://en.wikipedia.org/wiki/IDog)
+* We can extend our focus into music playback and visualization
+* Music playback
+
+Inputs
+* Audio, via 3.5mm jack and bluetooth
+* Buttons and on/off switch
+
+Outputs
+* Dog movements
+* Barking
+* Audio
+* Music visualization lights

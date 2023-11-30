@@ -2,5 +2,9 @@ Welcome to the ece4180-project wiki!
 
 Pages
 * [[Project Requirements]]
-* [[Initial Ideas]]
 * [[Resources]]
+
+Planning
+* [[Initial Ideas]]
+* [[Project Overview First Draft]]
+* [[Project Components Layout]]

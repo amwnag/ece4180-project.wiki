@@ -5,6 +5,6 @@ Pages
 * [[Resources]]
 
 Planning
-* [[Meeting 01 - Initial Ideas]]
-* [[Meeting 02 - Project Overview First Draft]]
-* [[Meeting 03 - Project Components Layout]]
+* [[Meeting 01 Initial Ideas]]
+* [[Meeting 02 Project Overview First Draft]]
+* [[Meeting 03 Project Components Layout]]

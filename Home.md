@@ -10,4 +10,4 @@ Planning
 * [[Meeting 03 Project Components Layout]]
 
 Project Info:
-* [[Plant-connected Desk Buddy]]
+* [Plant Buddy Overview](https://github.com/amwnag/ece4180-project/wiki/Plant%E2%80%90connected-Desk-Buddy)

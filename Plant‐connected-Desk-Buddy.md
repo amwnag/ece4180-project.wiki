@@ -4,9 +4,9 @@
 [insert photo of project here]
 
 This project aims to create an interactive desk toy that remotely monitors soil conditions of a plant nearby. The LCD screen displays information about soil moisture, connectivity, and audio levels. If the moisture levels are below a specific threshold, a frown is shown and an alarm sounds every few seconds. The volume of this alarm is controlled through an input dial on the desk buddy.
-<br> <br>
+<br/><br/> 
 ![Project Control Flow](https://github.com/amwnag/ece4180-project/blob/desk/images/PlantBuddyOverview.drawio.png)
-<br> <br>
+<br/><br/> 
 Three microcontrollers were used along with peripheral hardware elements to implement the desk buddy. One Raspberry Pi Zero W (Plant Pi) reads in moisture data from the sensor and a connected ADC. The Plant Pi communicates this data to another Raspberry Pi Zero W (Desk Pi) over Bluetooth. An mbed microcontroller receives the same data from the Desk Pi over a serial connection, and then updates the user interface display.
 
 ## Demo Video
@@ -34,9 +34,9 @@ Three microcontrollers were used along with peripheral hardware elements to impl
 ### Hardware Setup
 **Mbed**:
 1. Use the pinout diagrams below to connect the potentiometer, uLCD display, and buzzer to the mbed.
-<br> <br>
+<br/><br/> 
 ![mbed Plant Desk Buddy pinout](https://github.com/amwnag/ece4180-project/blob/desk/images/mbed_pinout.drawio.png)
-<br> <br>
+<br/><br/> 
 2. When the Desk Pi setup is complete, connect the mbed to a USB port on the pi via the mini USB to micro USB cable. This will enable pi to mbed serial communication.
 
 **Desk Pi**:

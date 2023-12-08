@@ -57,8 +57,8 @@ Three microcontrollers were used along with peripheral hardware elements to impl
 1. Download `bluetooth_receive.c` and `startup.sh` from the desk_pi folder in the github repo.
 2. Compile the C file with the line `gcc bluetooth_receive.c -o bluetooth_receive.o -Wall -lbluetooth`
 3. If you would like the program to start at boot, do the following:
-    a. In the terminal of the Desk Pi, enter the command `sudo nano /etc/rc.local`.
-    b. Add the line `sudo sh /home/[user]/[location of files]/startup.h &` before `exit 0`.
+    1. In the terminal of the Desk Pi, enter the command `sudo nano /etc/rc.local`.
+    2. Add the line `sudo sh /home/[user]/[location of files]/startup.h &` before `exit 0`.
 
 **Plant Pi**:
 1. 

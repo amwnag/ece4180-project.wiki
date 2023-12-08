@@ -34,7 +34,9 @@ Three microcontrollers were used along with peripheral hardware elements to impl
 ### Hardware Setup
 **Mbed**:
 1. Use the pinout diagrams below to connect the potentiometer, uLCD display, and buzzer to the mbed.
+<br> <br>
 ![mbed Plant Desk Buddy pinout](https://github.com/amwnag/ece4180-project/blob/desk/images/mbed_pinout.drawio.png)
+<br> <br>
 2. When the Desk Pi setup is complete, connect the mbed to a USB port on the pi via the mini USB to micro USB cable. This will enable pi to mbed serial communication.
 
 **Desk Pi**:
@@ -48,7 +50,8 @@ Three microcontrollers were used along with peripheral hardware elements to impl
 ### Software Setup
 **Mbed**:
 1. Download all the files in the mbed folder.
-2. Create a new project in Keil Studio Cloud Compiler
+2. Create a new project in Keil Studio Cloud Compiler. Upload the files to the project.
+3. With the mbed connected to the computer with Keil Studio opened via USB, build the project and download the build onto the mbed. 
 
 **Desk Pi**:
 1.

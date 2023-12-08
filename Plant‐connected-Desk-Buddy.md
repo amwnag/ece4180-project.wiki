@@ -40,7 +40,7 @@ Three microcontrollers were used along with peripheral hardware elements to impl
 2. When the Desk Pi setup is complete, connect the mbed to a USB port on the pi via the mini USB to micro USB cable. This will enable pi to mbed serial communication.
 
 **Desk Pi**:
-1.
+1. 
 2.
 
 **Plant Pi**:
@@ -54,12 +54,15 @@ Three microcontrollers were used along with peripheral hardware elements to impl
 3. With the mbed connected to the computer with Keil Studio opened via USB, build the project and download the build onto the mbed. 
 
 **Desk Pi**:
-1.
-2.
+1. Download `bluetooth_receive.c` and `startup.sh` from the desk_pi folder in the github repo.
+2. Compile the C file with the line `gcc bluetooth_receive.c -o bluetooth_receive.o -Wall -lbluetooth`
+3. If you would like the program to start at boot, do the following:
+    a. In the terminal of the Desk Pi, enter the command `sudo nano /etc/rc.local`.
+    b. Add the line `sudo sh /home/[user]/[location of files]/startup.h &` before `exit 0`.
 
 **Plant Pi**:
-1.
-2.
+1. 
+2. 
 
 
 

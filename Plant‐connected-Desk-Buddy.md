@@ -11,7 +11,8 @@ Three microcontrollers were used along with peripheral hardware elements to impl
 
 ## Demo Video
 
-[insert video here]
+[![Watch the video](http://i3.ytimg.com/vi/UxZS1Tiq9u8/hqdefault.jpg)](https://www.youtube.com/watch?v=UxZS1Tiq9u8)
+
 
 ## Parts List
 

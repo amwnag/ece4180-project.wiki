@@ -1,17 +1,17 @@
-## Authors
-
-Amanda Wang <br> 
-Devaughn Menezes <br> 
-Eileen Liu <br> 
-Sophia Griffith <br> 
-
 ## Overview
+**Team Members**: Amanda Wang, Devaughn Menezes, Eileen Liu, Sophia Griffith
 
-This project aims to create an interactive desk toy that remotely monitors soil conditions of a plant nearby. The LCD screen displays information about soil moisture, connectivity, and audio levels. An alarm will sound every [] minutes if the moisture levels are below a specific threshold. The volume of this alarm is controlled through an input dial on the desk buddy.
+[insert photo of project here]
+
+This project aims to create an interactive desk toy that remotely monitors soil conditions of a plant nearby. The LCD screen displays information about soil moisture, connectivity, and audio levels. If the moisture levels are below a specific threshold, a frown is shown and an alarm sounds every few seconds. The volume of this alarm is controlled through an input dial on the desk buddy.
 <br> <br>
-![Overview of Plant Desk Buddy Project](https://github.com/amwnag/ece4180-project/blob/desk/PlantBuddyOverview1.drawio.png)
+![Project Control Flow](https://github.com/amwnag/ece4180-project/blob/desk/PlantBuddyOverview1.drawio.png)
 <br> <br>
-Three microcontrollers were used along with peripheral hardware elements to implement the desk buddy. One Raspberry Pi Zero W (Plant Pi) reads in moisture data from the sensor and a connected ADC. The plant pi communicates this data to another Raspberry Pi Zero W (Desk Pi) over bluetooth. An mbed microcontroller receives the same data from the Desk Pi over a serial connection, and then updates the user interface display.
+Three microcontrollers were used along with peripheral hardware elements to implement the desk buddy. One Raspberry Pi Zero W (Plant Pi) reads in moisture data from the sensor and a connected ADC. The Plant Pi communicates this data to another Raspberry Pi Zero W (Desk Pi) over Bluetooth. An mbed microcontroller receives the same data from the Desk Pi over a serial connection, and then updates the user interface display.
+
+## Demo Video
+
+[insert video here]
 
 ## Parts List
 
@@ -22,6 +22,41 @@ Three microcontrollers were used along with peripheral hardware elements to impl
 * 1x [ADS1115](https://github.com/ControlEverythingCommunity/ADS1115/tree/master)
 * 1x [Soil moisture sensor](https://github.com/sparkfun/Soil_Moisture_Sensor)
 * 1x [uLCD display](https://os.mbed.com/users/4180_1/notebook/ulcd-144-g2-128-by-128-color-lcd/)
-* 1x [Speaker](https://www.sparkfun.com/products/11089)
-* 1x [2N3904 Driver Transistor](https://www.digikey.com/en/products/detail/nte-electronics-inc/2N3904/11648305)
+* 1x [Buzzer]
+* 2x Power Supply
+* 1x mini USB to micro USB cable
+
+**Software**
+* C/C++
+
+## Setup Instructions
+
+### Hardware Setup
+**Mbed**:
+1. Use the pinout diagrams below to connect the potentiometer, uLCD display, and buzzer to the mbed.
+![mbed Plant Desk Buddy pinout](https://github.com/amwnag/ece4180-project/blob/desk/images/mbed_pinout.drawio.png)
+2. When the Desk Pi setup is complete, connect the mbed to a USB port on the pi via the mini USB to micro USB cable. This will enable pi to mbed serial communication.
+
+**Desk Pi**:
+1.
+2.
+
+**Plant Pi**:
+1.
+2.
+
+### Software Setup
+**Mbed**:
+1. Download all the files in the mbed folder.
+2. Create a new project in Keil Studio Cloud Compiler
+
+**Desk Pi**:
+1.
+2.
+
+**Plant Pi**:
+1.
+2.
+
+
 
